@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Валиев Айнур - Frontend - разработчик</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Шапка с информацией о сотруднике -->
+        <header class="header">
+            <div class="header-content">
+                <div class="employee-info">
+                    <h1>Валиев Айнур</h1>
+                    <div class="position">Frontend - разработчик</div>
+                    <p class="description">
+                        Frontend-разработчик. 
+                        Стремлюсь создавать современные, отзывчивые и производительные пользовательские интерфейсы. 
+                        Фокусируюсь на разработке новых продуктов с нуля, нахождении оптимальных архитектурных решений и обеспечении безупречного пользовательского опыта. 
+                        Имею опыт работы с современными фреймворками, инструментами сборки и обеспечением кросс-браузерной совместимости
+                    </p>
+                </div>
+                <div class="employee-photo">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                        <span>Фото сотрудника</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Основная информация -->
+        <section class="section">
+            <h2><i class="fas fa-info-circle"></i> Основная информация</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Должность:</div>
+                    <div class="info-value">Junior Frontend Developer</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Отдел:</div>
+                    <div class="info-value">Разработки и инфраструктуры</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Опыт работы:</div>
+                    <div class="info-value">2 года</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Локация:</div>
+                    <div class="info-value">Казань, офис "Центральный"</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Email:</div>
+                    <div class="info-value">ainur-val@mail.ru</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Телефон:</div>
+                    <div class="info-value">+7 (999) 999-99-99</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Работа в проектах -->
+        <section class="section">
+            <h2><i class="fas fa-project-diagram"></i> Работа в проектах</h2>
+            <div class="projects-list">
+                <div class="project-item">
+                    <div class="project-name">Настройка модульной сборки с помощью Vite / Webpack 5</div>
+                    <div class="project-period">2022-2023</div>
+                </div>
+                <div class="project-item">
+                    <div class="project-name">Оптимизация загрузки приложения</div>
+                    <div class="project-period">2021-2022</div>
+                </div>
+                <div class="project-item">
+                    <div class="project-name">Миграция легаси-кода на современный стек</div>
+                    <div class="project-period">2020-2021</div>
+                </div>
+                <div class="project-item">
+                    <div class="project-name">Создание SSR-приложения с Next.js</div>
+                    <div class="project-period">2019-2020</div>
+                </div>
+                <div class="project-item">
+                    <div class="project-name">Реализация микрофронтенд-архитектуры</div>
+                    <div class="project-period">2018-2019</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Награды -->
+        <section class="section">
+            <h2><i class="fas fa-award"></i> Награды и достижения</h2>
+            <div class="awards-container">
+                <div class="awards-scroll-wrapper">
+                    <div class="awards-track" id="awardsTrack">
+                        <!-- Награды будут добавлены через JavaScript -->
+                    </div>
+                </div>
+                <div class="scroll-controls">
+                    <button class="scroll-btn prev-btn" id="prevBtn" aria-label="Предыдущие награды">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="scroll-btn next-btn" id="nextBtn" aria-label="Следующие награды">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                <div class="scroll-indicator">
+                    <span id="currentPosition">1</span> / <span id="totalAwards">5</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Навыки -->
+        <section class="section">
+            <h2><i class="fas fa-cogs"></i> Ключевые навыки</h2>
+            <div class="skills-container">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">React</div>
+                <div class="skill">Vite</div>
+                <div class="skill">Sass/SCSS</div>
+                <div class="skill">Jest</div>
+                <div class="skill">Figma</div>
+                <div class="skill">Bash</div>
+                <div class="skill">GitHub</div>
+            </div>
+        </section>
+
+        <!-- Подвал -->
+        <footer class="footer">
+            <p>© 2026 Компания "Кловери". Персональная страница сотрудника.</p>
+            <p>Информация обновлена: <span id="currentDate"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
